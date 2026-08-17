@@ -1,1 +1,8 @@
-Welcome to the minecraft-26.2 wiki!
+Welcome to the minecraft-26.2 wiki! Check out the sidebar for more information.
+
+If you have never used Modrinth before, read [Getting Started]().
+
+To learn more about the mods on your client and server, check out these pages:
+* [Client (Recommended) Mods](https://github.com/draxonaut/minecraft-26.2/wiki/Recommended-Mods)
+* [Server Mods]()
+
