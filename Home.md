@@ -4,5 +4,5 @@ If you have never used Modrinth before, read [Getting Started]().
 
 To learn more about the mods on your client and server, check out these pages:
 * [Client (Recommended) Mods](https://github.com/draxonaut/minecraft-26.2/wiki/Recommended-Mods)
-* [Server Mods]()
+* [Server Mods](https://github.com/draxonaut/minecraft-26.2/wiki/Server-Mods)
 
