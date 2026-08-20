@@ -52,10 +52,6 @@ Memory usage optimizations
 
 Speed up immediate mode rendering in Minecraft
 
-## <a href="https://modrinth.com/mod/scalablelux" target="_blank">ScalableLux</a>
-<img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/f6b572c6-cb83-410d-941f-0ba9c52f1567" />
-
-A Fabric mod based on Starlight that improves the performance of light updates in Minecraft.
 
 
 # Quality of Life Mods
@@ -71,6 +67,16 @@ A Minecraft mapping tool that creates 3D models of your Minecraft worlds and dis
 <img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/0785f4b6-0923-49f3-b201-822d035492d9" />
 
 Massively increase render distance without harming performance.
+
+## <a href="https://modrinth.com/mod/floodgate" target="_blank">Floodgate</a>
+<img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/517633eb-4f1c-451c-a4bf-bc3bfd8d351f" />
+
+Ability for clients to join Minecraft: Java Edition servers with Minecraft: Bedrock accounts without needing a paid Minecraft: Java Edition account.
+
+## <a href="https://modrinth.com/plugin/geyser" target="_blank">Geyser</a>
+<img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/4c40eb2a-994b-4564-b535-56e66dedddad" />
+
+A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.
 
 ## <a href="https://modrinth.com/mod/spark" target="_blank">Spark</a>
 <img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/02e766d1-916f-4125-8123-1cedf42ce9df" />
