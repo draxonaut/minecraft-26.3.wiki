@@ -29,10 +29,10 @@ Memory usage optimizations
 
 Speed up immediate mode rendering in Minecraft
 
-## <a href="https://modrinth.com/mod/scalablelux" target="_blank">ScalableLux</a>
-<img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/f6b572c6-cb83-410d-941f-0ba9c52f1567" />
+## <a href="https://modrinth.com/mod/packet-fixer" target="_blank">Packet Fixer</a>
+<img width="96" height="96" alt="image" src="https://cdn.modrinth.com/data/c7m1mi73/388af00d61fa57e7e10612bcc099bf6ee0794e5e.png" />
 
-A Fabric mod based on Starlight that improves the performance of light updates in Minecraft.
+A simple mod to fix various problems with packets, nbt and timeouts.
 
 ## <a href="https://modrinth.com/mod/sodium" target="_blank">Sodium</a>
 <img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/7d591b28-e4d7-45f3-8112-b68c5775f868" />
@@ -45,6 +45,11 @@ _Dependency for **Iris**_
 
 
 # Quality of Life Mods
+
+## <a href="https://modrinth.com/mod/bigsignwriter" target="_blank">Big Sign Writer</a>
+<img width="96" height="96" alt="image" src="https://cdn.modrinth.com/data/UCpxwAAu/f2e874b7eac4d6fd990612688e7f857df3bfb3af.png" />
+
+Easily write large, multi-line characters and symbols on signs!
 
 ## <a href="https://modrinth.com/mod/distanthorizons" target="_blank">Distant Horizons</a>
 <img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/0785f4b6-0923-49f3-b201-822d035492d9" />
@@ -85,6 +90,18 @@ Preserving the elements of Minecraft with exceptional quality, detail, and perfo
 
 Shaderpack for Minecraft: Java Edition. It's bright, colorful, and distinct.
 
+
+# Resource Packs
+
+## <a href="https://modrinth.com/resourcepack/low-on-fire" target="_blank">Low On Fire</a>
+<img width="96" height="96" alt="image" src="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" />
+
+Low fire on your screen! Vanilla Friendly.
+
+## <a href="https://modrinth.com/resourcepack/low-shield-pack" target="_blank">Low Shield</a>
+<img width="96" height="96" alt="image" src="https://cdn.modrinth.com/data/CZrLuVQo/4ae626dba10d5bcc73f9a7b0a50c22e572075b6b.png" />
+
+Lower your shield for a visible view!
 
 # API
 
