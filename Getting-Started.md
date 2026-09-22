@@ -4,10 +4,10 @@
 
 ### Option A: Automatic Download
 
-Click [This Link](https://github.com/draxonaut/minecraft-26.2/raw/refs/heads/main/26.2%20Optimized%201.0.1.mrpack) to download the modpack file directly from this repository.
+Click [This Link](https://github.com/draxonaut/minecraft-26.3/raw/refs/heads/main/26.3%20Optimized%201.0.0.mrpack) to download the modpack file directly from this repository.
 
 ### Option B: Manual Download
-* Navigate to the [26.2 Optimized 1.0.1.mrpack](https://github.com/draxonaut/minecraft-26.2/blob/main/26.2%20Optimized%201.0.1.mrpack) file in this repository.
+* Navigate to the [26.3 Optimized 1.0.0.mrpack](https://github.com/draxonaut/minecraft-26.3/blob/main/26.3%20Optimized%201.0.0.mrpack) file in this repository.
 * Click the three dots (**...**) labelled _"More file actions"_.
 * Click _Download_ to save the file.
 
